@@ -36,7 +36,7 @@ offat-api = "offat.api.__main__:start"
 
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.1.1"
+pytest = ">=8.1.1,<10.0.0"
 
 [tool.pytest.ini_options]
 testpaths = [
